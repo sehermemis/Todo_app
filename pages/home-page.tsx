@@ -59,7 +59,7 @@ const initialTodos: Todo[] = [
   },
 ];
 
-export function HomePage() {
+export  default function HomePage() {
   const [todos, setTodos] = useState<Todo[]>(initialTodos);
   const [filter, setFilter] = useState<FilterType>("all");
   const [isDark, setIsDark] = useState(false);
